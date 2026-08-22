@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jun-Kio • Produtos Coreanos</title>
+    <meta name="description" content="Produtos coreanos autenticos - skincare, maquiagem, cabelo, corpo e acessorios.">
+    <meta property="og:title" content="Jun-Kio • Produtos Coreanos">
+    <meta property="og:description" content="Produtos coreanos selecionados com entrega rapida.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23c4715e'/><text x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' font-family='serif' font-size='18' font-weight='bold' fill='white'>J</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;500;700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+<div class="bg-glow"></div>
+<div class="bg-glow-2"></div>
+
+<nav class="nav" id="mainNav">
+    <div class="container nav-inner">
+        <div class="nav-logo">Jun-<span>Kio</span></div>
+        <button class="nav-admin" id="adminBtn" aria-label="Area administrativa">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+            Admin
+        </button>
+    </div>
+</nav>
+
+<div class="modal-overlay" id="passwordModal">
+    <div class="modal-box">
+        <h3>Area Administrativa</h3>
+        <p>Digite a senha para acessar</p>
+        <input type="password" class="modal-input" id="passwordInput" maxlength="10" autocomplete="off">
+        <div class="modal-error" id="passwordError"></div>
+        <div class="modal-actions">
+            <button class="modal-cancel-btn" id="modalCancel">Cancelar</button>
+            <button class="modal-confirm" id="modalConfirm">Entrar</button>
+        </div>
+    </div>
+</div>
+
+<main>
+    <section class="hero">
+        <h1>Os melhores do<br><strong>universo coreano</strong></h1>
+        <p class="hero-desc">Skincare, maquiagem, cabelo, corpo e acessorios — tudo selecionado com curadoria para voce.</p>
+        <a href="#sec-bestseller" class="hero-cta">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+            Ver Produtos
+        </a>
+    </section>
+
+    <div class="container">
+        <div class="trust-bar">
+            <div class="trust-item"><div class="trust-icon green">🔒</div>Compra segura</div>
+            <div class="trust-item"><div class="trust-icon gold">📦</div>Entrega rastreavel</div>
+            <div class="trust-item"><div class="trust-icon pink">✓</div>Produtos originais</div>
+            <div class="trust-item"><div class="trust-icon green">💳</div>Parcele em ate 12x</div>
+        </div>
+    </div>
+
+    <div class="cat-nav" id="catNav">
+        <a href="#sec-bestseller" class="cat-chip" data-cat="bestseller"><span class="cat-dot"></span>Mais Vendidos</a>
+        <a href="#sec-new" class="cat-chip" data-cat="new"><span class="cat-dot"></span>Novidades</a>
+        <a href="#sec-sale" class="cat-chip" data-cat="sale"><span class="cat-dot"></span>Promocoes</a>
+        <a href="#sec-skincare" class="cat-chip" data-cat="skincare"><span class="cat-dot"></span>Skincare</a>
+        <a href="#sec-maquiagem" class="cat-chip" data-cat="maquiagem"><span class="cat-dot"></span>Maquiagem</a>
+        <a href="#sec-cabelo" class="cat-chip" data-cat="cabelo"><span class="cat-dot"></span>Cabelo</a>
+        <a href="#sec-corpo" class="cat-chip" data-cat="corpo"><span class="cat-dot"></span>Corpo</a>
+        <a href="#sec-acessorios" class="cat-chip" data-cat="acessorios"><span class="cat-dot"></span>Acessorios</a>
+    </div>
+
+    <div class="admin-bar" id="adminBar">
+        <div class="admin-bar-info">Logado como <strong>administrador</strong> · <span id="productCount">0</span> produtos</div>
+        <div class="admin-bar-actions">
+            <button class="btn-add-new" id="openAddForm"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>Novo Produto</button>
+            <button class="btn-download" id="downloadBtn"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>Salvar e Baixar</button>
+            <button class="btn-logout" id="logoutBtn">Sair</button>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="add-panel" id="addPanel">
+            <div class="add-header"><h2 id="formTitle">Novo Produto</h2><button class="add-close" id="closeAdd" aria-label="Fechar">✕</button></div>
+            <form class="add-form" id="addForm">
+                <div class="add-grid">
+                    <div class="add-group full"><label>Foto do Produto</label><div class="upload-zone" id="uploadZone"><input type="file" id="fileInput" accept="image/*"><div id="uploadPlaceholder"><span class="upload-ico">📷</span><div class="upload-txt">Clique ou arraste uma foto aqui<br><strong>JPG, PNG ou WEBP</strong></div></div><div class="upload-preview" id="uploadPreview"><img id="previewImg" src="" alt="Preview"><button type="button" class="remove-img" id="removeImg" aria-label="Remover imagem">✕</button></div></div></div>
+                    <div class="add-group full"><label for="fName">Nome do Produto *</label><input type="text" id="fName" placeholder="Ex: Base coreana SPF50" required></div>
+                    <div class="add-group"><label for="fPrice">Preco *</label><input type="text" id="fPrice" placeholder="R$ 89,90" required></div>
+                    <div class="add-group"><label for="fOldPrice">Preco Antigo (opcional)</label><input type="text" id="fOldPrice" placeholder="R$ 120,00"></div>
+                    <div class="add-group full"><label for="fDesc">Descricao (opcional)</label><textarea id="fDesc" placeholder="Breve descricao do produto..."></textarea></div>
+                    <div class="add-group"><label for="fBadge">Categoria *</label><select id="fBadge" required><option value="">Selecione...</option><option value="bestseller">Mais Vendidos</option><option value="new">Novidades</option><option value="sale">Promocoes</option><option value="skincare">Skincare</option><option value="maquiagem">Maquiagem</option><option value="cabelo">Cabelo</option><option value="corpo">Corpo</option><option value="acessorios">Acessorios</option></select></div>
+                    <div class="add-group"><label for="fLink">Link do Produto *</label><input type="url" id="fLink" placeholder="https://shope.ee/..." required></div>
+                    <div class="add-actions"><button type="submit" class="btn-save" id="submitBtn">Salvar Produto</button><button type="button" class="btn-clear" id="clearForm">Limpar</button></div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div class="container" id="produtos"><div class="search-wrap"><span class="search-icon">🔍</span><input type="text" id="searchInput" placeholder="Buscar produto..." aria-label="Buscar produtos"></div></div>
+
+    <div class="container" id="productSections">
+        <section class="section" id="sec-bestseller"><div class="section-header"><div class="section-icon gold">⭐</div><h2 class="section-title">Mais Vendidos</h2><span class="section-count" id="count-bestseller">0</span></div><div class="grid" id="grid-bestseller"><div class="section-empty"><span>📦</span>Nenhum produto nesta categoria ainda</div></div></section>
+        <section class="section" id="sec-new"><div class="section-header"><div class="section-icon green">🆕</div><h2 class="section-title">Novidades</h2><span class="section-count" id="count-new">0</span></div><div class="grid" id="grid-new"><div class="section-empty"><span>📦</span>Nenhum produto nesta categoria ainda</div></div></section>
+        <section class="section" id="sec-sale"><div class="section-header"><div class="section-icon pink">🔥</div><h2 class="section-title">Promocoes</h2><span class="section-count" id="count-sale">0</span></div><div class="grid" id="grid-sale"><div class="section-empty"><span>📦</span>Nenhum produto nesta categoria ainda</div></div></section>
+        <section class="section" id="sec-skincare"><div class="section-header"><div class="section-icon rose">🧴</div><h2 class="section-title">Skincare</h2><span class="section-count" id="count-skincare">0</span></div><div class="grid" id="grid-skincare"><div class="section-empty"><span>📦</span>Nenhum produto nesta categoria ainda</div></div></section>
+        <section class="section" id="sec-maquiagem"><div class="section-header"><div class="section-icon lilac">💄</div><h2 class="section-title">Maquiagem</h2><span class="section-count" id="count-maquiagem">0</span></div><div class="grid" id="grid-maquiagem"><div class="section-empty"><span>📦</span>Nenhum produto nesta categoria ainda</div></div></section>
+        <section class="section" id="sec-cabelo"><div class="section-header"><div class="section-icon sky">💇</div><h2 class="section-title">Cabelo</h2><span class="section-count" id="count-cabelo">0</span></div><div class="grid" id="grid-cabelo"><div class="section-empty"><span>📦</span>Nenhum produto nesta categoria ainda</div></div></section>
+        <section class="section" id="sec-corpo"><div class="section-header"><div class="section-icon peach">🧖</div><h2 class="section-title">Corpo</h2><span class="section-count" id="count-corpo">0</span></div><div class="grid" id="grid-corpo"><div class="section-empty"><span>📦</span>Nenhum produto nesta categoria ainda</div></div></section>
+        <section class="section" id="sec-acessorios"><div class="section-header"><div class="section-icon gray">🎀</div><h2 class="section-title">Acessorios</h2><span class="section-count" id="count-acessorios">0</span></div><div class="grid" id="grid-acessorios"><div class="section-empty"><span>📦</span>Nenhum produto nesta categoria ainda</div></div></section>
+    </div>
+</main>
+
+<footer class="footer"><div class="footer-brand">Jun-<span>Kio</span></div><p class="footer-text"><span id="footerYear"></span></p></footer>
+<div class="toast-box" id="toastBox"></div>
+
+<!-- MARCADOR: os dados ficam aqui dentro do script -->
+<script>
+var PRODUCTS_DATA = [];
+var ADMIN_PASSWORD = '1207';
+/* MARCADOR_FIM_DADOS */
+</script>
+
+<script type="module" src="scripts/main.js"></script>
+</body>
+</html>
